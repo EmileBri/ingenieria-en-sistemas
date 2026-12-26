@@ -23,8 +23,11 @@ public class Portada extends javax.swing.JFrame {
         @Override
         public void paint (Graphics g)
         {
-        imagen = new ImageIcon(getClass().getResource("")).getImage();
-        g.drawImage(imagen,0,0, getWidth(), getHeight(),this);
+        java.net.URL recurso = getClass().getResource("/imagenes/fondo.png");
+        if (recurso != null) {
+            imagen = new ImageIcon(recurso).getImage();
+            g.drawImage(imagen, 0, 0, getWidth(), getHeight(), this);
+        }
         setOpaque(false);
         super.paint(g);
         }

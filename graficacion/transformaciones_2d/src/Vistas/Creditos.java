@@ -50,7 +50,7 @@ public class Creditos extends javax.swing.JFrame {
         integrante.setText("Integrante equipo:");
 
         alumno.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        alumno.setText("19380527 - Hugo Emiliano Vargas Briones         ");
+        alumno.setText("Hugo Emiliano Vargas Briones");
 
         copyright.setFont(new java.awt.Font("Arial Rounded MT Bold", 0, 18)); // NOI18N
         copyright.setText("Copyright");
@@ -59,16 +59,16 @@ public class Creditos extends javax.swing.JFrame {
         linea1.setText("Este software es una obra intelectual creada por alumnos de la carrera de Ingeniería");
 
         linea2.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        linea2.setText("Sistemas Computacionales del Instituto Tecnológico de Ciudad Victoria. Prohibida su");
+        linea2.setText("Sistemas Computacionales del Instituto Tecnológico de Ciudad Victoria.");
 
         linea3.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        linea3.setText("reproduccion total o parcial sin consentimiento de los autores. Los autores de este ");
+        linea3.setText("Proyecto académico publicado bajo la licencia MIT del repositorio. Los autores de este ");
 
         linea4.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         linea4.setText("tipo de producto no se hacen responsables por el uso indebido de esta información.");
 
         linea5.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
-        linea5.setText("Prohibida su comercialización, ya que es un software de propósito educativo.");
+        linea5.setText("Software desarrollado con propósito educativo.");
 
         software.setFont(new java.awt.Font("Arial", 0, 18)); // NOI18N
         software.setText("Apache Netbeans IDE 12.5 (Java)");

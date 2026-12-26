@@ -1,4 +1,4 @@
-package trans2dmildred;
+package Transformaciones2D;
 
 // Importaciones
 import Controlador.Controlador;

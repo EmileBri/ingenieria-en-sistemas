@@ -1,4 +1,4 @@
-# Ingeniería en Sistemas Computacionales — ISC, TecNM Campus Victoria
+# Ingeniería en Sistemas Computacionales (ISC, TecNM Campus Victoria)
 
 Proyectos seleccionados de la licenciatura en Ingeniería en Sistemas Computacionales (Instituto Tecnológico de Ciudad Victoria, TecNM), previos a la maestría MCID en la FIC-UAT.
 
@@ -12,19 +12,25 @@ Proyectos seleccionados de la licenciatura en Ingeniería en Sistemas Computacio
 
 ## Taller de Base de Datos
 
-Tres scripts SQL sobre una base de datos académica:
+Tres scripts SQL sobre bases de datos académicas (suponen la creación previa de sus esquemas `FBD_1_ProductosClientes`, `Tarea1_3` y `Ejercicio`):
 
-- `consultas.sql` — consultas SELECT con JOINs y agrupaciones
-- `comandos_dml.sql` — operaciones INSERT, UPDATE y DELETE
-- `procedimientos_almacenados.sql` — procedimientos con parámetros de entrada y salida
+- `consultas.sql`: consultas SELECT con JOINs y agrupaciones
+- `comandos_dml.sql`: operaciones INSERT, UPDATE y DELETE
+- `procedimientos_almacenados.sql`: procedimientos con parámetros de entrada y salida
 
 ## Graficación
 
 Dos aplicaciones Java con interfaz gráfica (Swing/AWT) que implementan transformaciones geométricas mediante matrices:
 
-- **2D**: traslación, rotación, escalado y sus versiones genéricas e inversas sobre figuras en el plano
-- **3D**: las mismas transformaciones extendidas al espacio tridimensional con manejo de color
+- Aplicaciones 2D: traslación, rotación, escalado y sus versiones genéricas e inversas sobre figuras en el plano
+- Aplicaciones 3D: las mismas transformaciones extendidas al espacio tridimensional con manejo de color
+
+Las imágenes de fondo son opcionales; si no existe `/imagenes/fondo.png` en el classpath, las ventanas abren sin error.
 
 ## Tecnologías
 
 Java, Swing/AWT, SQL (MySQL)
+
+## Licencia
+
+Distribuido bajo licencia MIT (ver `LICENSE`).
